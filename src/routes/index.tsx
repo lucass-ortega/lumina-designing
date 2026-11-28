@@ -363,7 +363,7 @@ function Index() {
               <span className="hidden md:inline">· © 2026 Buenos Aires, AR</span>
             </div>
             <div className="flex gap-8">
-              <a href="#" className="transition-colors hover:text-foreground">Instagram</a>
+              <a href="https://www.instagram.com/lumina___design/" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-foreground">Instagram</a>
               <a href="#" className="transition-colors hover:text-foreground">LinkedIn</a>
               <a href="#" className="transition-colors hover:text-foreground">Behance</a>
             </div>
