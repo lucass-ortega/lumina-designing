@@ -171,7 +171,7 @@ function Index() {
           </p>
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
-              href="#contacto"
+              href="https://wa.me/5491178128315"
               className="w-full rounded-xl bg-gradient-to-r from-[color:var(--accent-blue)] to-[color:var(--accent-purple)] px-8 py-4 font-bold text-white transition-all hover:shadow-[0_0_40px_rgba(75,107,255,0.45)] active:scale-95 sm:w-auto"
             >
               Empezar un proyecto
