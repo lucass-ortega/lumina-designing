@@ -341,7 +341,7 @@ function Index() {
               </svg>
             </a>
             <a
-              href="https://wa.me/5491148887839"
+              href="https://wa.me/5491178128315"
               aria-label="WhatsApp"
               className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-[color:var(--accent-blue)] to-[color:var(--accent-purple)] p-3.5 text-white shadow-[0_0_30px_rgba(75,107,255,0.45)] transition-all hover:scale-110 hover:shadow-[0_0_45px_rgba(168,85,247,0.55)] focus:outline-none focus:ring-2 focus:ring-[color:var(--accent-purple)] focus:ring-offset-2 focus:ring-offset-background"
             >
